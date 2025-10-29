@@ -1,0 +1,20 @@
+:root{
+  --accent:#4f46e5;
+}
+body{
+  
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+#pdfFrame{ background: #fff }
+#previewWrap{ background: linear-gradient(90deg, rgba(255,255,255,0.9), rgba(250,250,255,0.9)); }
+#status{ min-height: 1.25rem }
+
+.btn-primary{ background: var(--accent); border: none ; }
+.btn-primary:hover{ filter:brightness(.95) }
+
+/* make the iframe content centered when empty */
+#previewWrap:empty::before{
+  content: "No report yet — select a sector and click Generate";
+  display:block; color:#6b7280; text-align:center; margin:auto; padding:2rem;
+}
